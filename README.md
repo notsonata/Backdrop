@@ -85,3 +85,7 @@ Found a problem? [Open an issue](https://github.com/notsonata/Backdrop/issues) a
 ## Thanks
 
 The lock screen feature builds on what [Loomwall](https://github.com/vasuag09/Loomwall) and [Mayfly's Wallpaper Lab](https://github.com/MysticalMayfly/mayflys-wallpaper-lab) worked out. Backdrop isn't affiliated with Apple.
+
+## License
+
+Backdrop is free and open source under the [MIT License](LICENSE).
