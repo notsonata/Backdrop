@@ -88,4 +88,4 @@ The lock screen feature builds on what [Loomwall](https://github.com/vasuag09/Lo
 
 ## License
 
-Backdrop is free and open source under the [MIT License](LICENSE).
+Copyright © 2026 notsonata. Backdrop is free and open source under the [GNU General Public License v3.0](LICENSE). You can use, change and share it, but if you share your own version, you must share its source code under the same license.
