@@ -36,7 +36,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, NSWind
         if model.library.state.showsMenuBarIcon ?? true {
             guard statusItem == nil else { return }
             let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
-            item.button?.image = NSImage(systemSymbolName: "play.rectangle.on.rectangle", accessibilityDescription: "Backdrop")
+            item.button?.image = .menuBar
             let menu = NSMenu()
             menu.delegate = self
             item.menu = menu
