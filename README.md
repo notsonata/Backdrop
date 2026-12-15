@@ -4,7 +4,7 @@
 
 <h1 align="center">Backdrop</h1>
 
-<p align="center">Use your own videos as live wallpapers on your Mac's desktop and lock screen.</p>
+<p align="center">A simple Mac app for setting your own live wallpapers on your desktop and lock screen.</p>
 
 <p align="center">
   <a href="https://github.com/notsonata/Backdrop/releases/latest"><strong>Download the latest version</strong></a>
